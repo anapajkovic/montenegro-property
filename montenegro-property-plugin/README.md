@@ -39,7 +39,7 @@ It runs nothing on your machine and asks for no credentials. When Claude calls a
 In Claude Code:
 
 ```
-/plugin marketplace add anavujisic/montenegro-property
+/plugin marketplace add anapajkovic/montenegro-property
 /plugin install montenegro-property@ana-pajkovic
 ```
 
