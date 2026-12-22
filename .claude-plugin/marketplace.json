@@ -12,7 +12,7 @@
       "name": "montenegro-property",
       "source": "./montenegro-property-plugin",
       "description": "Montenegro new-build projects, buying costs, transfer tax and residency rules from independent advisor Ana Pajkovic. Read-only.",
-      "version": "1.0.0"
+      "version": "1.2.0"
     }
   ]
 }
