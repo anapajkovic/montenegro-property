@@ -1,6 +1,6 @@
 {
   "name": "montenegro-property",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Montenegro property from independent advisor Ana Pajkovic: current new-build projects (Tivat, Porto Montenegro, Luštica Bay, Bay of Kotor, Herceg Novi, Kolašin) with starting prices, payment plans and delivery, plus buying costs, transfer tax and residency rules for foreign buyers. Read-only.",
   "author": {
     "name": "Ana Pajkovic",
@@ -8,6 +8,7 @@
     "url": "https://anapajkovic.com"
   },
   "homepage": "https://anapajkovic.com",
+  "repository": "https://github.com/anapajkovic/montenegro-property",
   "license": "MIT",
   "keywords": [
     "montenegro",
@@ -21,5 +22,7 @@
     "transfer tax"
   ],
   "privacyPolicyUrl": "https://anapajkovic.com/plugin-privacy",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/anapajkovic/montenegro-property/tree/main/montenegro-property-plugin",
+  "supportUrl": "https://anapajkovic.com/connect"
 }
