@@ -23,7 +23,7 @@ The plugin also includes one skill, `montenegro-property`, a plain-text guide te
 ## What it connects to
 
 One remote MCP server, read-only, no sign-in:
-`https://wkroaoprtqaxaykbgtcg.supabase.co/functions/v1/montenegro-mcp`
+`https://anapajkovic.com/mcp`
 
 It runs nothing on your machine and asks for no credentials. When Claude calls a tool, only that tool's arguments are sent (an area, a budget, a project name, a price). Your conversation, name and contact details are not sent, and nothing creates an enquiry.
 
